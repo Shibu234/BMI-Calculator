@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI-calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">BMI Calculator</h1>
+        <div class="weight-wrapper">
+            <label for="weight">Weight</label>
+            <input type="number" id="weight" placeholder="Kilogram" min="0" name="weight-box" class="input-box">
+        </div>
+        <div class="height-wrapper">
+            <label for="height">Height</label>
+            <input type="number" name="height-box" id="height" placeholder="Centimeter" class="input-box">
+        </div>
+        <div class="result-wrapper">
+            <div class="bmi">BMI</div>
+            <p class="desc"> Body Weight
+                <span class="bmi-category"></span>
+            </p>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+</html>
